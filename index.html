@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электроника МК-155</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <!-- Дисплей (Экран) -->
+        <div class="display" id="display">0</div>
+
+        <!-- Основная панель с клавишами -->
+        <div class="main-panel">
+
+
+                            
+            
+            <!-- ОТДЕЛЬНОЕ КОЛЕСИКО СЛЕВА -->
+            <div class="wheel-column">
+                <div class="wheel-container">
+                    <!-- Верхняя стрелка -->
+                    <button class="wheel-arrow top-arrow">▲</button>
+                    
+                    <!-- Основное колесо с текущим значением -->
+                    <div class="wheel-display">
+                        <div class="wheel-value" id="wheel-value">0</div>
+                    </div>
+                    
+                    <!-- Нижняя стрелка -->
+                    <button class="wheel-arrow bottom-arrow">▼</button>
+                    
+                    <!-- Метки (только для отображения) -->
+                    <div class="wheel-label top-label">2</div>
+                    <div class="wheel-label bottom-label">10</div>
+                </div>
+            </div>
+
+            <!-- ЦЕНТРАЛЬНЫЙ БЛОК С СЕТКОЙ -->
+            <div class="buttons-grid">
+
+                <!-- Левый столбец управляющих кнопок -->
+                <button class="btn control">П+</button>
+                <button class="btn control">П-</button>
+                <button class="btn control">ИП</button>
+                <button class="btn control">СП</button>
+
+                <!-- Второй столбец (большие кнопки СК и С) -->
+                <button class="btn control big-vertical">СК</button>
+                <button class="btn control big-vertical">С</button>
+
+                <!-- Центральный блок с цифрами (3x3) -->
+                <button class="btn seven">7</button>
+                <button class="btn eight">8</button>
+                <button class="btn nine">9</button>
+                <button class="btn four">4</button>
+                <button class="btn five">5</button>
+                <button class="btn six">6</button>
+                <button class="btn one">1</button>
+                <button class="btn two">2</button>
+                <button class="btn three">3</button>
+
+                <!-- Нижний ряд (0 и ,) -->
+                <button class="btn num wide-horizontal">0</button>
+                <button class="btn num">,</button>
+
+                <!-- ПРАВАЯ ГРУППА ОПЕРАЦИЙ (отдельная сетка 2x2 + 1) -->
+                <div class="operations-grid">
+                    <button class="btn op">-</button>
+                    <button class="btn op">÷</button>
+                    <button class="btn op big-vertical">+</button>
+                    <button class="btn op big-vertical">×</button>
+                    <button class="btn op wide-horizontal">=</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
