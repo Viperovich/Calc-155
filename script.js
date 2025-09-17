@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', function() {
     const display = document.getElementById('display');
     const buttons = document.querySelectorAll('.btn');
-    
+    //todo : 
     let disp = '';
     let realA = '';
     let realB = '';
@@ -148,7 +148,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 }
                 let aStr = realA.toString();
                 if((aStr.includes('9999999999') || aStr.includes('000000001') || aStr.includes('000000002'))){
-                    if(realA.toFixed(7) !== 0) realA = realA.toFixed(7);
+                    if(realA.toFixed(11) !== 0) realA = realA.toFixed(11);
                 }
                 expOrder = '';
                 update1();
@@ -157,18 +157,18 @@ document.addEventListener('DOMContentLoaded', function() {
     function update1(){
         if(flotA || flotB) flotn = true;
         let aStr = Math.abs(realA).toString();
-        if(aStr.length > 9 && flotn){
-            realA = parseFloat(realA.toString().slice(0, 9))
+        if(aStr.length > 12 && flotn){
+            realA = parseFloat(realA.toString().slice(0, 12))
         }
-        else if(aStr.length === 9 && flotn){
+        else if(aStr.length === 12 && flotn){
             if(realA.toString().includes(',') === false){
                 if(flotA) flotA =false;
                 if(flotB) flotB = false;
                 flotn = false;
             }
         }
-        if(aStr.length > 8 && !flotn){
-            realA = parseFloat(realA.toString().slice(0, 7));
+        if(aStr.length > 11 && !flotn){
+            realA = parseFloat(realA.toString().slice(0, 11));
         }
         aStr = Math.abs(realA).toString();
         if(aStr.includes('e')){
@@ -209,7 +209,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         return;
                     }
                     else{
-                        if(disp.toString().length <= 8 && flotB){ 
+                        if(disp.toString().length <= 12 && flotB){ 
                             if(memorysign !== false){
                                 disp =key;
                                 memorysign = false;
@@ -219,7 +219,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             updateDisplay(disp);
                             return;
                         }
-                        else if(disp.toString().length <= 7){
+                        else if(disp.toString().length <= 11){
                             if(key === '0' && (disp === '' || disp === '0' || disp === 0)){
                                 display.textContent = 0;
                                 signdisplay.textContent = '';
@@ -293,7 +293,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         return;
                     }
                     else{
-                        if(disp.toString().length <= 8 && flotA){ 
+                        if(disp.toString().length <= 12 && flotA){ 
                             if(memorysign !== false){
                                 disp =key;
                                 memorysign = false;
@@ -303,7 +303,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             updateDisplay(disp);
                             return;
                         }
-                        if(disp.toString().length <= 7){
+                        if(disp.toString().length <= 11){
                             if(key === '0' && disp === ''){
                                 disp = 0;
                                 display.textContent = 0;
